@@ -439,3 +439,4 @@ const dictionary = {
     { type: "other", de: "bevor", ru: "прежде чем, до того как" },
     { type: "other", de: "während", ru: "в то время как, во время" }
   ]
+};
