@@ -392,7 +392,7 @@ const dictionary = {
     { type: "other", de: "ungefähr", ru: "примерно, приблизительно" },
     { type: "other", de: "zunächst", ru: "сначала, сперва" }
 ],
-  "Lektion 8: Während andere lange nachdenken": [
+    "Lektion 8: Während andere lange nachdenken": [
     // СУЩЕСТВИТЕЛЬНЫЕ
     { type: "noun", de: "die Anleitung", ru: "инструкция, руководство" },
     { type: "noun", de: "die Cafeteria", ru: "кафетерий" },
@@ -438,4 +438,4 @@ const dictionary = {
     { type: "other", de: "bloß", ru: "просто, всего лишь" },
     { type: "other", de: "bevor", ru: "прежде чем, до того как" },
     { type: "other", de: "während", ru: "в то время как, во время" }
-  ],
+  ]
