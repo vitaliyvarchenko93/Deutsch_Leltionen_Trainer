@@ -436,6 +436,5 @@ const dictionary = {
     { type: "other", de: "stundenlang", ru: "часами, на протяжении часов" },
     { type: "other", de: "bloß", ru: "просто, всего лишь" },
     { type: "other", de: "bevor", ru: "прежде чем, до того как" },
-    { type: "other", de: "während", ru: "в то время как, во время" },
-  ]
-};
+    { type: "other", de: "während", ru: "в то время как, во время" }
+  ],
