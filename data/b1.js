@@ -390,7 +390,8 @@ const dictionary = {
     { type: "other", de: "momentan", ru: "в данный момент, сейчас" },
     { type: "other", de: "tagsüber", ru: "днём, в течение дня" },
     { type: "other", de: "ungefähr", ru: "примерно, приблизительно" },
-    { type: "other", de: "zunächst", ru: "сначала, сперва" },
+    { type: "other", de: "zunächst", ru: "сначала, сперва" }
+],
   "Lektion 8: Während andere lange nachdenken": [
     // СУЩЕСТВИТЕЛЬНЫЕ
     { type: "noun", de: "die Anleitung", ru: "инструкция, руководство" },
