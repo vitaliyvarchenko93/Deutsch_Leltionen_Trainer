@@ -512,5 +512,54 @@ const dictionary = {
     { type: "other", de: "gesunde Nahrungsmittel", ru: "здоровые продукты питания" },
     { type: "other", de: "gute Abwehrkräfte", ru: "хорошие защитные силы, хороший иммунитет" },
     { type: "other", de: "frische Luft", ru: "свежий воздух" }
+  ],
+  "Lektion 10: Hätte ich das bloß anders gemacht!": [
+    // СУЩЕСТВИТЕЛЬНЫЕ
+    { type: "noun", de: "die Batterie", ru: "батарея, аккумулятор" },
+    { type: "noun", de: "das Benzin", ru: "бензин" },
+    { type: "noun", de: "der Gedanke", ru: "мысль" },
+    { type: "noun", de: "das Portemonnaie", ru: "кошелёк, бумажник" },
+    { type: "noun", de: "die Geldbörse", ru: "кошелёк, портмоне" },
+    { type: "noun", de: "die Rede", ru: "речь" },
+    { type: "noun", de: "der Schein", ru: "купюра, документ, видимость" },
+    { type: "noun", de: "der Lottoschein", ru: "лотерейный билет" },
+    { type: "noun", de: "der Stau", ru: "пробка, затор" },
+    { type: "noun", de: "die Strecke", ru: "участок пути, дистанция" },
+    { type: "noun", de: "das Zeug", ru: "вещи, барахло, ерунда" },
+    { type: "noun", de: "die CD-ROM", ru: "компакт-диск, CD-ROM" },
+    { type: "noun", de: "die Viertelstunde", ru: "четверть часа, 15 минут" },
+
+    // ГЛАГОЛЫ
+    { type: "verb", de: "lügen", perfekt: "hat gelogen", ru: "врать, лгать", context: { de: "Er hat mir ins Gesicht gelogen.", ru: "Он соврал мне прямо в лицо." } },
+    { type: "verb", de: "machen", perfekt: "hat gemacht", ru: "делать", context: { de: "Ich habe einen großen Fehler gemacht.", ru: "Я совершил большую ошибку." } },
+    { type: "verb", de: "prüfen", perfekt: "hat geprüft", ru: "проверять, испытывать", context: { de: "Hast du die Batterie schon geprüft?", ru: "Ты уже проверил аккумулятор?" } },
+    { type: "verb", de: "schiefgehen", perfekt: "ist schiefgegangen", ru: "пойти не так, провалиться", context: { de: "Leider ist der Plan völlig schiefgegangen.", ru: "К сожалению, план полностью провалился." } },
+    { type: "verb", de: "starten", perfekt: "ist gestartet", ru: "заводиться, стартовать", context: { de: "Der Motor ist bei der Kälte nicht gestartet.", ru: "В мороз двигатель не завёлся." } },
+    { type: "verb", de: "stecken", perfekt: "hat gesteckt", ru: "вставлять, торчать, находиться", context: { de: "Der Schlüssel hat noch im Schloss gesteckt.", ru: "Ключ ещё торчал в замке." } },
+    { type: "verb", de: "stecken lassen", perfekt: "hat stecken lassen", ru: "оставить в замке, бросить (не доделав)", context: { de: "Ich habe den Schlüssel im Auto stecken lassen.", ru: "Я оставил ключ в машине." } },
+    { type: "verb", de: "ziehen", perfekt: "hat gezogen", ru: "тянуть, тащить", context: { de: "Wir haben das Auto an die Seite gezogen.", ru: "Мы оттащили машину в сторону." } },
+    { type: "verb", de: "bemerken", perfekt: "hat bemerkt", ru: "замечать, подмечать", context: { de: "Sie hat den Fehler erst spät bemerkt.", ru: "Она заметила ошибку только поздно." } },
+    { type: "verb", de: "einfallen", perfekt: "ist eingefallen", ru: "приходить в голову, вспоминаться", context: { de: "Mir ist sein Name nicht eingefallen.", ru: "Мне не пришло в голову его имя." } },
+
+    // ДРУГИЕ ЧАСТИ РЕЧИ И ФРАЗЫ
+    { type: "other", de: "Bus verpassen", ru: "опоздать на автобус" },
+    { type: "other", de: "Portemonnaie vergessen", ru: "забыть кошелёк" },
+    { type: "other", de: "Schlüssel stecken lassen", ru: "оставить ключ в замке" },
+    { type: "other", de: "Benzintank ist leer", ru: "бензобак пуст" },
+    { type: "other", de: "Batterie ist leer", ru: "аккумулятор разряжен" },
+    { type: "other", de: "Motor startet nicht", ru: "двигатель не заводится" },
+    { type: "other", de: "Pullover zu heiß waschen", ru: "постирать свитер при слишком высокой температуре" },
+    { type: "other", de: "im Stau stehen", ru: "стоять в пробке" },
+    { type: "other", de: "geblitzt werden", ru: "попасть под камеру контроля скорости" },
+    { type: "other", de: "da kann man nichts machen", ru: "тут ничего не поделаешь" },
+    { type: "other", de: "schief", ru: "кривой, косой, неудачный" },
+    { type: "other", de: "nass", ru: "мокрый" },
+    { type: "other", de: "zornig", ru: "разгневанный, сердитый" },
+    { type: "other", de: "zufällig", ru: "случайный, случайно" },
+    { type: "other", de: "völlig", ru: "совершенно, полностью" },
+    { type: "other", de: "weg", ru: "прочь, убранный" },
+    { type: "other", de: "weg sein", ru: "пропасть, исчезнуть" },
+    { type: "other", de: "wochenlang", ru: "неделями, в течение недель" },
+    { type: "other", de: "weshalb", ru: "почему, отчего" }
   ]
 };
