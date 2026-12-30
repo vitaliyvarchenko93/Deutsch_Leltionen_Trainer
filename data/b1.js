@@ -562,4 +562,3 @@ const dictionary = {
     { type: "other", de: "wochenlang", ru: "неделями, в течение недель" },
     { type: "other", de: "weshalb", ru: "почему, отчего" }
   ]
-};
